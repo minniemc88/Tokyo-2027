@@ -1,0 +1,119 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2027 東京七天六夜</title><style>
+:root{--n:#23406B;--r:#D9482F;--y:#F2B441;--p:#E58FA6;--g:#2F7D6B;--b:#7FB9D6;--bg:#EEF4F3;--s1:#DDEEF6;--s2:#FFF1CF;--s3:#E4ECF8;--s4:#F4F4F1}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--n);font:16px/1.7 "Microsoft JhengHei","微軟正黑體","PingFang TC",sans-serif}
+main{max-width:520px;margin:auto;padding:12px}.card{background:#fff;border:1.5px solid var(--n);border-radius:16px;padding:14px;margin:12px 0}
+h1{font-size:24px;margin:6px 0}h2{font-size:20px;margin:4px 0 8px}h3{font-size:17px;margin:0}
+.tag{display:inline-block;font-size:14px;padding:0 8px;border-radius:99px;border:1.5px solid var(--n);margin:2px 4px 2px 0;background:#fff}.ex{background:var(--y)}.must{background:var(--r);color:#fff;border-color:var(--r)}
+#nav{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:12px 0}#nav button{min-height:64px;border-radius:16px;border:1.5px solid var(--n);background:#fff;color:var(--n);font:inherit;font-size:17px;cursor:pointer}#nav button.on{background:var(--n);color:#fff}
+button,input,select{font:inherit;color:var(--n)}.btn{min-height:44px;padding:0 14px;border-radius:12px;border:1.5px solid var(--n);background:var(--y);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+input,select{min-height:44px;border:1.5px solid var(--n);border-radius:12px;padding:0 10px;background:#fff;max-width:100%}
+.back{width:100%;justify-content:center;background:var(--n);color:#fff;margin-top:12px}
+.days{display:flex;gap:8px;overflow-x:auto;padding:4px 0}.days button{flex:0 0 auto;min-width:78px;min-height:64px;border:1.5px solid var(--n);border-radius:14px;background:#fff;font:inherit;line-height:1.3;cursor:pointer}.days button.on{background:var(--n);color:#fff}
+.sum{position:sticky;top:0;z-index:5;background:#fff;border:1.5px solid var(--n);border-radius:16px;padding:8px 12px;margin:8px 0}.sum summary{cursor:pointer;min-height:32px}
+.st{border:1.5px solid var(--n);border-radius:16px;padding:12px;margin:0}.st.s{background:var(--s1);border-left:8px solid var(--b)}.st.f{background:var(--s2);border-left:8px solid var(--y)}.st.b{background:var(--s3);border-style:dashed}.st.w,.st.e{background:var(--s4)}.st.x{background:var(--s4)}
+.st.done h3{text-decoration:line-through;opacity:.6}.tr{margin:6px 0 6px 18px;padding:6px 10px;border-left:3px dotted var(--n);font-size:15px;color:var(--g)}
+.anim .st,.anim .tr{animation:pop .45s cubic-bezier(.3,1.5,.5,1) both;animation-delay:calc(var(--i)*70ms)}@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.96)}}
+.pass{display:flex;padding:0;overflow:hidden}.pass>div{padding:12px}.pass .stub{background:var(--n);color:#fff;width:96px;text-align:center;font-size:14px}.big{font-size:28px;font-weight:bold}
+.bar{height:14px;border:1.5px solid var(--n);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--g)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.li{display:flex;gap:10px;align-items:center;min-height:44px}.li input{width:24px;min-height:24px;height:24px}
+#hero svg{width:100%;height:auto;display:block}.sw{transform-origin:50% 0;animation:sw 3s ease-in-out infinite alternate}.up{animation:up 3s ease-in infinite}.rp{animation:rp 3s ease-in-out infinite alternate}
+@keyframes sw{to{transform:rotate(6deg)}}@keyframes up{from{opacity:.8;transform:translateY(0)}to{opacity:0;transform:translateY(-12px)}}@keyframes rp{to{transform:scaleX(1.12)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}small{font-size:14px}
+.mc{border:1.5px solid var(--n);border-radius:16px;overflow:hidden;background:#fff;margin:12px 0}.mc .hd{padding:14px;overflow:hidden}.mc .hd small{display:block;opacity:.9}.mc .hd b{font-size:28px}
+.mr{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 14px;border-top:1px solid #dfe7ea}.mr.th{color:#6b7c93;font-size:14px;border-top:0;background:#f6f9fa}
+.pill{border-radius:99px;padding:0 10px;font-size:14px;white-space:nowrap}.pm{background:#FBE4EA;color:#B03A62}.pb{background:#DDEEF6;color:var(--n)}.num{font-variant-numeric:tabular-nums}
+</style></head><body><main>
+<div id="hero" class="card" style="padding:8px"><svg viewBox="0 0 400 190" role="img" aria-label="東京插畫">
+<rect width="400" height="190" fill="#F8E7E0" rx="10"/><circle cx="330" cy="40" r="22" fill="#F2B441"/>
+<path d="M20 140 L90 70 L160 140Z" fill="#7FB9D6"/><path d="M75 85 L90 70 L105 85 L95 90 L90 84 L83 90Z" fill="#fff"/>
+<path d="M270 140 L283 40 L296 140Z" fill="#fff" stroke="#23406B" stroke-width="3"/><rect x="278" y="55" width="10" height="6" fill="#23406B"/>
+<path d="M200 140 L215 55 L230 140Z" fill="#D9482F"/><rect x="209" y="70" width="12" height="6" fill="#fff"/><path d="M215 55V35" stroke="#D9482F" stroke-width="3"/>
+<g fill="#E58FA6"><circle cx="40" cy="60" r="5"/><circle cx="55" cy="48" r="5"/><circle cx="62" cy="66" r="5"/></g>
+<g class="sw"><path d="M150 0V22" stroke="#23406B" stroke-width="3"/><ellipse cx="150" cy="48" rx="22" ry="27" fill="#D9482F" stroke="#23406B" stroke-width="2"/><text x="150" y="55" font-size="20" text-anchor="middle" fill="#fff">雷</text></g>
+<rect y="140" width="400" height="50" fill="#23406B"/><g class="rp" style="transform-origin:200px 160px"><path d="M30 160h70M150 172h90M280 162h80" stroke="#7FB9D6" stroke-width="3"/></g>
+<g fill="#fff" stroke="#23406B" stroke-width="2"><ellipse cx="85" cy="150" rx="18" ry="7"/></g><g class="up" fill="none" stroke="#fff" stroke-width="3"><path d="M78 143q-5-8 0-14M90 143q-5-8 0-14"/></g></svg>
+<h1>🗼 2027 東京七天六夜</h1><div id="cd"></div></div>
+<nav id="nav"></nav><section id="v"></section></main>
+<script>
+// ===== TRIP_DATA：所有「範例」資料集中在此，可直接修改。ex:true 會顯示「範例」徽章 =====
+const T={start:"2027-01-24T00:00:00+09:00",end:"2027-01-30T23:59:00+09:00",who:"彬彬 ＆ 米妮",
+flights:[{k:"去程",ex:0,al:"捷星 GK18",d:"1/24（日）",f:"高雄 KHH",ft:"國際線",ftm:"15:10",to:"成田 NRT",tt:"第3航廈",ttm:"19:40",dur:"3 小時 30 分",seat:"4A（米妮）、4B（彬彬）",pnr:"LW6NXM",bag:"手提7kg／託運20kg",note:"報到截止 14:25"},
+{k:"回程",ex:0,al:"捷星 GK17",d:"1/30（六）",f:"成田 NRT",ft:"第3航廈",ftm:"09:25",to:"高雄 KHH",tt:"國際線",ttm:"13:00",dur:"4 小時 35 分",seat:"8E（米妮）、8D（彬彬）",pnr:"LW6NXM",bag:"手提7kg／託運20kg",note:"報到截止 07:40"}],
+hotels:[{n:"東京錦系町里士滿飯店",a:"3 Chome-2-7 Kotobashi, Sumida City, Tokyo 130-0022",st:"錦糸町站",w:5,ci:"15:00",co:"11:00",no:"請填訂房編號",nights:"1/24～1/27（3晚）"},
+{n:"ALFIT HOTEL & BAR AKASAKA",a:"2 Chome-14-34 Akasaka, Minato City, Tokyo 107-0052",st:"赤坂見附站",w:5,ci:"15:00",co:"11:00",no:"請填訂房編號",nights:"1/27～1/29（2晚）"},
+{n:"東橫INN 成田機場",a:"千葉縣成田市（請補上地址）",st:"成田機場站",w:5,ci:"15:00",co:"10:00",no:"請填訂房編號",nights:"1/29～1/30（1晚）"}],
+// 行程：[類型 s景點 f餐廳 b購物 x交通/住宿, 時間, 名稱, 詳細, 前一段交通]
+days:[
+{d:"1/24",w:"日",th:"抵達成田 → 錦糸町",h:0,a:[["x","15:10","高雄機場起飛","捷星 GK18，15:10 前請完成報到（截止 14:25）",""],["x","19:40","成田機場 T3 入境","入境審查、領行李、入境卡",""],["x","22:00","抵達錦糸町住宿","東京錦系町里士滿飯店，辦理入住（時間為預估）","🚆 T3 步行約 15 分到成田機場第2航廈站 → 搭京成 Access 特急（往 羽田機場／西馬込 方向）到押上站，約 55 分 → 轉東京Metro半藏門線（往 澀谷 方向）到錦糸町站，約 3 分（合計約 80 分）"]],r:[]},
+{d:"1/25",w:"一",th:"龜有・柴又（烏龍派出所）",h:1,a:[["s","10:45","烏龍派出所紀念館","10:00 開館，預計 1.5 小時","🚇 錦糸町站搭半藏門線（直通東武線，往 南栗橋／東武動物公園 方向）到北千住站，約 20 分 → 轉 JR 常磐線各站停車（往 取手 方向）到龜有站，約 8 分（合計約 40 分）"],["b","12:15","Ario 龜有購物中心","可順路逛，約 10:00 開始營業","🚶 步行約 5 分"],["s","13:00","龜有香取神社","預計 30 分","🚶 步行約 10 分"],["s","13:30","龜有公園前派出所・兩津勘吉像","拍照約 30 分","🚶 步行約 5 分"],["f","14:00","葛飾伊勢屋（甜點）","和菓子・預算約 ¥800","🚶 步行約 5 分"],["f","14:45","Sagano（文字燒）","日式文字燒・預算約 ¥1,500・建議先查營業時間","🚶 步行約 8 分"],["s","16:00","柴又帝釋天參道・商店街","龜家本舖，預計 2 小時","🚆 龜有站搭 JR 常磐線（往 取手 方向）到金町站，約 3 分 → 轉京成金町線（往 柴又 方向）到柴又站，約 5 分（合計約 15 分）"],["f","18:30","晴空塔 Solamachi 晚餐","餐廳街選擇多，自行挑選","🚆 柴又站搭京成金町線到京成高砂站，約 8 分 → 轉京成押上線（往 押上 方向）到押上站，約 15 分（合計約 25 分）"],["s","20:00","晴空塔夜景","預計 1 小時（可選）","🚶 同在押上站旁，步行約 3 分"],["x","21:30","回錦糸町飯店","","🚇 押上站搭半藏門線（往 澀谷 方向）到錦糸町站，1 站約 3 分"]],r:["Ario 龜有購物中心（室內）","烏龍派出所紀念館"]},
+{d:"1/26",w:"二",th:"淺草・秋葉原・上野",h:0,a:[["s","10:30","淺草寺・雷門","寺內與仲見世通禁止邊走邊吃","🚇 錦糸町站搭半藏門線（往 押上 方向）到押上站，約 3 分 → 轉都營淺草線（往 西馬込 方向）到淺草站，約 5 分，步行約 3 分到雷門（合計約 15 分）"],["b","11:30","仲見世通商店街","伴手禮、人形燒；多數店約 10:00～18:00","🚶 從雷門直接步行進入"],["s","12:30","淺草花屋敷","預計 1.5 小時","🚶 步行約 5 分"],["f","14:00","夏の家（在地炸豬排）","炸豬排・預算約 ¥1,500","🚶 步行約 5 分"],["s","15:00","秋葉原","電器街、動漫周邊","🚇 淺草站搭銀座線（往 澀谷 方向）到末廣町站，約 10 分，步行約 5 分到電器街"],["s","16:30","不忍池（划船）","10:00 起可划船，預計 1 小時","🚆 秋葉原站搭 JR 山手線外回（往 上野・池袋 方向）到上野站，約 4 分，步行約 8 分到不忍池"],["b","17:30","玩具店 Yamashiroya 上野","玩具、公仔","🚶 步行約 10 分（回到上野站前）"],["b","18:00","阿美橫丁商店街","零食藥妝，滿 ¥5,000 可免稅（需護照）","🚶 步行約 3 分"],["f","19:00","焼肉一心たん助 上野本店","厚切り牛タン食べ放題・預算約 ¥4,000・建議訂位","🚶 步行約 5 分"],["s","21:00","丸之內仲通","燈飾點燈至 23:00","🚆 上野站搭 JR 山手線內回（往 東京・品川 方向）到東京站，約 8 分，步行約 5 分"],["x","22:30","回錦糸町飯店","","🚆 東京站搭 JR 總武快速線（往 千葉 方向，月台在地下）到錦糸町站，約 8 分"]],r:["秋葉原電器街","上野國立博物館"]},
+{d:"1/27",w:"三",th:"皇居・東京車站・六本木",h:1,a:[["x","10:00","錦糸町退房，先去赤坂放行李","ALFIT HOTEL & BAR AKASAKA 先寄放或辦理入住","🚇 錦糸町站搭半藏門線（往 澀谷 方向）到永田町站，約 25 分，步行約 5 分到飯店"],["s","11:45","小網神社","預計 40 分","🚇 永田町站搭半藏門線（往 押上 方向）到水天宮前站，約 12 分，步行約 10 分"],["s","13:00","皇居（東御苑）","預計 1.5 小時","🚶 步行約 10 分到水天宮前站 → 搭半藏門線（往 澀谷 方向）到大手町站，約 3 分，步行約 5 分到大手門"],["b","14:30","東京一番街","動漫與伴手禮、免稅櫃台","🚶 從大手門步行約 15 分到東京站丸之內北口"],["b","15:00","大丸東京店 B1F","買 PRESS BUTTER SAND","🚶 東京站八重洲北口直通，步行約 3 分"],["b","15:20","大丸東京店 8～10F","買鞋墊","🛗 同棟電梯上樓"],["f","16:00","AFURI（有樂町）","柚子鹽拉麵・預算約 ¥1,200","🚆 東京站搭 JR 山手線外回（往 品川 方向）到有樂町站，約 3 分"],["s","17:15","芝公園（傍晚的東京鐵塔）","預計 1 小時","🚶 步行約 5 分到日比谷站 → 搭都營三田線（往 目黑 方向）到芝公園站，約 8 分"],["s","18:15","六本木櫸木坂通","燈飾散步，預計 1 小時","🚶 步行約 5 分到赤羽橋站 → 搭都營大江戶線（往 都廳前 方向）到六本木站，約 4 分，步行約 5 分"],["f","19:30","鰻の成瀬 六本木店","鰻魚飯・預算約 ¥2,000","🚶 步行約 5 分"],["s","21:00","東京鐵塔（可去可不去）","會繞路，視體力決定","🚇 六本木站搭都營大江戶線（往 汐留 方向）到赤羽橋站，約 4 分，步行約 5 分"],["x","22:15","回赤坂飯店","ALFIT HOTEL & BAR AKASAKA","🚇 赤羽橋站搭大江戶線（往 都廳前 方向）到青山一丁目站，約 8 分 → 轉銀座線（往 淺草 方向）到赤坂見附站，約 2 分（依飯店實際最近站調整）"]],r:["東京車站一番街","大丸東京店"]},
+{d:"1/28",w:"四",th:"原宿・澀谷",h:1,a:[["s","10:30","明治神宮","預計 1.5 小時","🚇 赤坂見附站搭銀座線（往 澀谷 方向）到表參道站，約 8 分 → 轉千代田線（往 代代木上原 方向）到明治神宮前站，約 2 分，步行約 5 分到神宮入口（合計約 20 分）"],["f","12:00","I'm donut?（原宿）","甜甜圈・預算約 ¥800・會排隊","🚶 步行約 10 分"],["s","13:00","抹茶體驗","需預約，可視預約時間調整","🚶 依預約地點，步行約 10 分"],["f","14:30","京都勝牛 原宿明治通店","炸牛排・預算約 ¥2,000","🚶 步行約 10 分"],["b","15:30","Kiddy Land","買「我們這一家」周邊","🚶 步行約 10 分（原宿・表參道）"],["b","16:15","On／Onitsuka Tiger","附近有 On 與鬼塚虎；今天買完明天就不用買了","🚶 步行約 5 分"],["s","17:00","澀谷十字路口・忠犬八公像","預計 40 分","🚆 原宿站搭 JR 山手線外回（往 澀谷・品川 方向）到澀谷站，約 3 分，步行約 3 分"],["s","18:00","澀谷 SKY","要帶護照・建議日落時段購票","🚶 步行約 5 分（在澀谷站上方）"],["b","19:30","澀谷唐吉軻德","藥妝零食，可免稅","🚶 步行約 5 分"],["f","20:15","澀谷晚餐（待決定）","自行選擇","🚶 步行約 5 分"],["x","21:45","回赤坂飯店","ALFIT HOTEL & BAR AKASAKA","🚇 澀谷站搭銀座線（往 淺草 方向）到赤坂見附站，約 12 分"]],r:["澀谷 PARCO／Hikarie","原宿竹下通"]},
+{d:"1/29",w:"五",th:"豪德寺・新宿・下北澤",h:0,a:[["x","09:45","行李 Airporter 送去飯店","事先預約宅配至東橫INN 成田機場　<a href='https://www.kkday.com/zh-tw/product/115284-tokyo-sightseeing-luggage-delivery-airport-station?cid=18124&ud1=blog&ud2=airportertokyo' target='_blank'>KKday 預約頁</a>",""],["s","11:00","豪德寺（招財貓）","預計 1 小時","🚇 赤坂見附站搭丸之內線（往 荻窪 方向）到新宿站，約 15 分 → 轉小田急線各站停車（往 唐木田／本厚木 方向）到豪德寺站，約 15 分（合計約 40 分）"],["s","12:15","回新宿","電車移動","🚆 豪德寺站搭小田急線各站停車（往 新宿 方向）到新宿站，約 15 分"],["b","13:00","運動用品店（看起來很專業的）","鞋子：鬼塚虎、On 在附近","🚶 步行約 10 分（新宿站周邊）"],["b","14:30","Hands（新宿店）","生活雜貨","🚶 步行約 10 分"],["s","16:00","櫻神宮","預計 40 分","🚆 新宿站搭 JR 山手線外回（往 澀谷・品川 方向）到澀谷站，約 7 分 → 轉東急田園都市線（往 中央林間 方向）到桜新町站，約 10 分，步行約 5 分（合計約 30 分）"],["b","17:15","下北澤","二手衣與咖啡","🚇 桜新町站搭田園都市線（往 澀谷 方向）到澀谷站，約 10 分 → 轉京王井之頭線（往 吉祥寺 方向）到下北澤站，約 5 分（合計約 25 分）"],["x","21:30","入住 東橫INN 成田機場","明早 9:25 班機，早點休息","🚇 下北澤站搭井之頭線（往 澀谷 方向）到澀谷站，約 5 分 → 轉 JR 成田特快 N'EX（往 成田機場 方向）到成田機場第2航廈站，約 85 分，再步行或搭接駁到飯店（約 2 小時，請以 Google 地圖確認班次）"]],r:["吉祥寺商店街","史努比博物館（待確認）"]},
+{d:"1/30",w:"六",th:"成田 → 返台",h:0,a:[["x","07:00","東橫INN 成田機場退房","報到截止 07:40",""],["x","09:25","成田 T3 起飛","捷星 GK17","🚶 搭飯店接駁或電車到成田機場，再步行至 T3 約 15 分"],["x","13:00","抵達高雄","行程結束 🎉",""]],r:[]}]};
+const W=[{i:"☀️",hi:10,lo:3,p:10,t:"保暖外套＋圍巾"},{i:"⛅",hi:9,lo:2,p:20,t:"羽絨外套、手套"},{i:"🌧️",hi:8,lo:3,p:60,t:"防水外套＋摺傘"}];
+const $=s=>document.querySelector(s),L=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}},S=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+let tab=0,day=0,rain=0,fresh=1,done=L("done",{}),ex=L("ex",[]),rate=L("rate",0.21),bud=L("bud",100000),chk=L("chk2",null);
+const TABS=[["✈️","機票"],["📅","行程"],["✅","行前準備"],["🏨","住宿資訊"],["💰","Money"],["🧾","退稅流程"]];
+const mp=q=>`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
+const bk=`<button class="btn back" onclick="go(-1)">↩ 回到主選單</button>`;
+const EX=`<span class="tag ex">範例</span>`;
+function go(t){if(t>=0){tab=t;fresh=1}r();scrollTo({top:t<0?$('#nav').offsetTop-8:$('#nav').offsetTop,behavior:'smooth'})}
+function nav(){$('#nav').innerHTML=TABS.map((t,i)=>`<button class="${i==tab?'on':''}" onclick="go(${i})"><div style="font-size:24px">${t[0]}</div>${t[1]}</button>`).join('')}
+const tm=z=>new Date().toLocaleTimeString('zh-TW',{timeZone:z,hour:'2-digit',minute:'2-digit',hour12:false});
+function cd(){const n=new Date(),s=new Date(T.start),e=new Date(T.end);let h;
+if(n<s){const m=Math.floor((s-n)/6e4);h=`<div class="big">距出發 ${Math.floor(m/1440)} 天 ${Math.floor(m%1440/60)} 時 ${m%60} 分</div>`}
+else if(n<=e){const d=Math.min(6,Math.floor((n-s)/864e5)),a=T.days[d].a,hm=tm('Asia/Tokyo'),nx=a.find(x=>x[1]>hm);h=`<div class="big">${T.days[d].d}（${T.days[d].w}）Day ${d+1}</div>下一站：${nx?nx[1]+' '+nx[2]:'今日行程已完成'}`}
+else h='<div class="big">旅程結束，歡迎回家 🏠</div>';
+$('#cd').innerHTML=h+`<br><small>${T.who}｜2027/1/24（日）～1/30（六）｜日本比台灣快 1 小時</small><br><b>🇯🇵 日本 ${tm('Asia/Tokyo')}　🇹🇼 台灣 ${tm('Asia/Taipei')}</b>`}
+const tot=i=>ex.filter(x=>x.d==i).reduce((a,x)=>a+x.y,0);
+function pass(f){return `<div class="card pass"><div style="flex:1"><span class="tag">${f.k}</span>${f.ex?EX:''}<b>${f.al}</b><div>${f.d}</div><div class="row" style="justify-content:space-between"><div><div class="big">${f.ftm}</div>${f.f}<br><small>${f.ft}</small></div><div>✈️<br><small>${f.dur}</small></div><div style="text-align:right"><div class="big">${f.ttm}</div>${f.to}<br><small>${f.tt}</small></div></div><small>座位 ${f.seat}<br>訂單 ${f.pnr}｜${f.bag}<br><span class="tag must">⏰ ${f.note}</span><br>時間皆為當地時間</small></div><div class="stub">BOARDING<br>PASS<br>✈</div></div>`}
+function v0(){return `<h2>機票</h2>`+T.flights.map(pass).join('')+bk}
+function v1(){const D=T.days[day],w=W[D.h?0:1]&&W[rain?2:D.h?0:1],list=rain&&D.r.length?D.r.map(n=>["s","—",n,"雨天替代",""]):D.a;
+const hid=Math.min(day>=5?2:day>=3?1:0,2),H=T.hotels[hid];
+const sum=`<div class="card" style="margin:8px 0">${w.i} ${w.lo}～${w.hi}°C｜降雨機率 ${w.p}%<br>${w.t}</div>`;
+const cards=list.map((a,i)=>{const k=day+'-'+i+rain,tg='',ic={s:'🏯',f:'🍜',b:'🛍️',x:'✈️',w:'🛏️',e:'🥐'}[a[0]];
+return (a[4]?`<div class="tr" style="--i:${i*2}">${a[4]}</div>`:'')+`<div class="st ${a[0]} ${done[k]?'done':''}" style="--i:${i*2+1}"><div class="row"><small>${a[1]}</small>${tg}${a[0]=='f'?'<span class="tag">建議訂位</span>':''}</div><h3>${ic} ${a[2]}</h3><div>${a[3]}</div><a class="btn" style="margin-top:6px" href="${mp(a[2]+' 東京')}" target="_blank">📍 地圖</a></div>`}).join('');
+return `<h2>每日行程</h2><div class="days">${T.days.map((d,i)=>`<button class="${i==day?'on':''}" onclick="day=${i};fresh=1;r()"><small>Day ${i+1}</small><br><b>${d.d}</b>（${d.w}）</button>`).join('')}</div>
+<h3>${D.th}</h3>${sum}<label class="li"><input type="checkbox" ${rain?'checked':''} onchange="rain=this.checked?1:0;fresh=1;r()"> 🌧️ 雨天替代方案</label>
+<div class="${fresh?'anim':''}">${cards}</div>
+`+bk}
+function tg(k){done[k]=!done[k];S('done',done);fresh=0;r()}
+let gs=L("gs","https://script.google.com/macros/s/AKfycbxdZ-H4lP0xGZhle8z1abCNHWiQyrjT9U7lDjGoXpTmQxALTC0f5HWa9zQEAdKW9XnU/exec");
+let sm='';function rs(){const e=$('#sm');if(e)e.textContent=sm}
+function send(p){if(!gs)return;p.time=new Date().toLocaleString('zh-TW');try{fetch(gs,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify(p)}).then(()=>{sm='☁️ 已送出 '+new Date().toLocaleTimeString('zh-TW');rs()}).catch(()=>{sm='⚠️ 同步失敗：此頁面環境可能擋外部連線';rs()})}catch(e){sm='⚠️ 同步失敗';rs()}}
+function sync(x){send({type:'expense',date:T.days[x.d-1].d,day:x.d,item:x.n,jpy:x.y,twd:Math.round(x.y*rate),payer:x.p,split:x.sp=='both'?'平分':x.sp+'自己'})}
+function add(d,a,n){const y=+$('#'+a).value;if(!y)return;const x={d,y,n:$('#'+n).value||'未命名',p:($('#qp')||{}).value||'彬彬',sp:($('#qs')||{}).value||'both'};ex.push(x);S('ex',ex);sync(x);fresh=0;r()}
+function del(i){ex.splice(i,1);S('ex',ex);fresh=0;r()}
+const DEF={todo:[{t:"保險",w:"各自負責"},{t:"飯店",w:"米妮"},{t:"高鐵時間"},{t:"🍉西瓜卡"},{t:"網卡"},{t:"換日幣"},{t:"入境卡",l:"https://www.threads.com/share/BCGCyUkRTf/",ln:"教學"},{t:"東京鐵塔票",w:"彬彬"},{t:"澀谷 SKY 票",w:"彬彬"},{t:"各種交通",w:"彬彬"},{t:"抹茶體驗的票",w:"彬彬",l:"https://www.klook.com/zh-TW/activity/184482-tokyo-matcha-experience-whisk-your-own/",ln:"Klook"},{t:"屋形船的票",w:"彬彬"},{t:"Skyliner 要買嗎？"},{t:"Airporter 行李宅配預約",l:"https://www.kkday.com/zh-tw/product/115284-tokyo-sightseeing-luggage-delivery-airport-station?cid=18124&ud1=blog&ud2=airportertokyo",ln:"KKday"}],
+bag:["酸痛貼布","網路卡","日幣","充電線","行動電源","常備藥","烘衣器","護照（澀谷 SKY、退稅）"].map(t=>({t}))};
+let ct='todo';const CN={todo:"行前待辦",bag:"行李準備",buy:"必買清單"};
+function cl(){if(!chk){chk={};for(const k in DEF)chk[k]=DEF[k].map(o=>({...o,c:0}))}return chk}
+function ck(i,v){chk[ct][i].c=v?1:0;S('chk2',chk);r()}
+function ad(){const v=$('#ni').value.trim();if(!v)return;chk[ct].push({t:v,c:0});S('chk2',chk);r()}
+function v2(){const c=cl(),all=[...c.todo,...c.bag],dn=all.filter(x=>x.c).length,l=c[ct],by=(dat.buy||[]).filter(x=>!x.done);
+const body=ct=='buy'?`<div class="card"><div class="row"><b>米妮要買（尚未購買 ${by.length} 項）</b><button class="btn" onclick="upd()">🔄 更新</button></div><small id="sm">${sm}</small><br><small>在試算表打勾後按更新，已買的會從這裡消失</small>${by.map(x=>`<div class="li"><span>🛒 ${esc(x.item)}<br><small>${x.shop?'📍 '+esc(x.shop)+'　':''}${x.price?'💰 '+esc(x.price):''}</small></span></div>`).join('')||'<br>🎉 都買完了'}</div>`
+:`<div class="card">${l.map((x,i)=>`<div class="li"><input type="checkbox" ${x.c?'checked':''} onchange="ck(${i},this.checked)"><span style="flex:1;${x.c?'text-decoration:line-through;opacity:.6':''}">${x.t}${x.l?` <a href="${x.l}" target="_blank">🔗${x.ln||'連結'}</a>`:''}<br><small>${x.w?'👤 '+x.w:''}</small></span><button class="btn" style="background:#fff;min-height:36px" onclick="chk[ct].splice(${i},1);S('chk2',chk);r()">✕</button></div>`).join('')}<div class="row"><input id="ni" placeholder="新增項目" style="flex:1"><button class="btn" onclick="ad()">新增</button></div></div>`;
+return `<h2>行前準備</h2><div class="card"><b>待辦＋行李進度 ${dn} / ${all.length}</b><div class="bar"><i style="width:${all.length?dn/all.length*100:0}%"></i></div></div><div class="row">${Object.keys(CN).map(k=>`<button class="btn" style="${k==ct?'background:var(--n);color:#fff':'background:#fff'}" onclick="ct='${k}';r()">${CN[k]}</button>`).join('')}</div>${body}`+bk}
+function v3(){return `<h2>住宿</h2>`+T.hotels.map(h=>`<div class="card"><h3>${h.n}</h3>${h.nights}<br>📍 ${h.a}<br>🚉 ${h.st} 步行 ${h.w} 分<br>入住 ${h.ci}／退房 ${h.co}<br>訂房編號：${h.no}<br><a class="btn" href="${mp(h.n+' '+h.a)}" target="_blank">📍 Google 地圖</a></div>`).join('')+bk}
+const SEED={shared:[{item:"機票",amount:40796,payer:"米妮",paid:"是"},{item:"飯店1（未稅）",amount:8226,payer:"米妮",paid:"",note:"錦糸町"},{item:"飯店2",amount:6855,payer:"米妮",paid:""}],minnie:[],bin:[],buy:[{item:"日革防蟎墊",shop:"3coins",price:""},{item:"Open speedy Bottle Dryer",shop:"3coins",price:""},{item:"透明收納袋",shop:"3coins",price:""},{item:"極暖發熱衣 493521",shop:"UQ",price:"<890"},{item:"AIRism 睡衣",shop:"UQ",price:""},{item:"Light Weight Duffle Bag 1133394",shop:"Mont-bell",price:"<830"},{item:"ANESSA 安耐曬 三合一光感水凝粉霜",shop:"唐吉軻德",price:"<882"},{item:"小林製藥 牙套（維持器）清潔錠",shop:"唐吉軻德",price:""},{item:"蜜芋餡奶油夾心餅乾",shop:"7-11",price:""},{item:"砂糖樹－焦糖烤蘋果布蕾",shop:"7-11",price:""},{item:"PRESS BUTTER SAND 紅茶口味",shop:"",price:""},{item:"我們這一家娃娃",shop:"Kiddy Land",price:""},{item:"鞋墊（基本-樂／跑步-快／長站-癒／扁平足-剛）",shop:"新宿 Hands",price:""},{item:"瀏海造型棒",shop:"",price:"<299"},{item:"吹風機",shop:"Bic Camera",price:""},{item:"郭的衣服",shop:"UQ",price:""},{item:"史努比髮夾",shop:"不知道",price:""}],at:"試算表快照，尚未連線更新"};
+let dat=L("dat2",SEED),stl=0;
+const $n=n=>Math.round(n).toLocaleString(),esc=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const nm=(p,d)=>/彬/.test(p||'')?'彬彬':/米/.test(p||'')?'米妮':d,yes=v=>/^(是|true|y|yes|v|✓|1)$/i.test(String(v??'').trim());
+const pf=a=>a.filter(x=>!dat.shared.some(s=>(String(s.item).includes(x.item)||String(x.item).includes(s.item))&&Math.abs(x.amount-s.amount/2)<1));
+async function upd(){if(!gs){sm='請先填入 Apps Script 網址';rs();return}sm='⏳ 更新中…';rs();
+try{const j=await (await fetch(gs+(gs.includes('?')?'&':'?')+'t='+Date.now())).json();dat={shared:j.shared||[],minnie:j.minnie||[],bin:j.bin||[],buy:j.buy||[],at:j.at||new Date().toLocaleString('zh-TW')};S('dat2',dat);stl=0;sm='已同步最新資料';r()}
+catch(e){sm='⚠️ 無法讀取試算表：此頁面環境可能擋外部連線，或 Apps Script 尚未加入讀取功能';rs()}}
+function settle(){const P={彬彬:0,米妮:0},O={彬彬:0,米妮:0};
+dat.shared.forEach(x=>{if(yes(x.paid))return;P[nm(x.payer,'米妮')]+=x.amount;O.彬彬+=x.amount/2;O.米妮+=x.amount/2});
+[['米妮',pf(dat.minnie)],['彬彬',pf(dat.bin)]].forEach(([o,a])=>a.forEach(x=>{P[nm(x.payer,o)]+=x.amount;O[o]+=x.amount}));
+const net=P.彬彬-O.彬彬,w=net<-.5?'彬彬 → 米妮':net>.5?'米妮 → 彬彬':'';
+return `<div class="card"><h3>🤝 結算</h3>彬彬先付 NT$${$n(P.彬彬)}｜應負擔 NT$${$n(O.彬彬)}<br>米妮先付 NT$${$n(P.米妮)}｜應負擔 NT$${$n(O.米妮)}<div class="big">${w?w+' NT$'+$n(Math.abs(net)):'已結清 ✅'}</div><small>共同項目自動分 2 人；個人表中等於共同項目一半的列會自動略過；「付清」為是的視為已還款，不計入。</small></div>`}
+const pill=p=>p=='米妮'?'<span class="pill pm">👩 米妮</span>':p=='彬彬'?'<span class="pill pb">👨 彬彬</span>':'';
+function tbl(t,a,sh,tc,bg,ic){const sum=a.reduce((s,x)=>s+x.amount,0);
+return `<div class="mc"><div class="hd" style="background:${bg};color:${tc}"><span style="float:right;font-size:36px;opacity:.5">${ic}</span><small>${t}</small><b>NT$ ${$n(sum)}</b></div><div class="mr th"><span>項目</span><span>金額${sh?'　　　先付':''}</span></div>${a.map(x=>`<div class="mr"><span style="flex:1">${esc(x.item)}${x.note?'<small>（'+esc(x.note)+'）</small>':''}${sh&&yes(x.paid)?'<small>（已還）</small>':''}</span><b class="num">$${$n(x.amount)}</b>${sh?pill(nm(x.payer,'')):''}</div>`).join('')||'<div class="mr"><small>尚無項目</small></div>'}</div>`}
+function v4(){return `<h2>帳務</h2><div class="row" style="justify-content:space-between"><small id="sm">${sm||'尚未更新（目前顯示試算表快照）'}</small><button class="btn" style="background:#fff" onclick="upd()">🔄 更新</button></div><button class="btn" style="width:100%;justify-content:center;min-height:56px;background:var(--n);color:#fff;font-size:18px;margin:12px 0" onclick="stl=!stl;r()">🪙 結算：誰要給誰錢？</button>${stl?settle():''}${tbl('公費總支出',dat.shared,1,'#fff','var(--g)','👥')}${tbl('米妮個人支出',pf(dat.minnie),0,'var(--n)','var(--p)','👩')}${tbl('彬彬個人支出',pf(dat.bin),0,'#fff','var(--n)','👨')}<small>資料時間：${esc(dat.at)}</small><div class="card"><small>Apps Script 網址</small><input value="${gs}" style="width:100%" onchange="gs=this.value.trim();S('gs',gs)"></div>`+bk}
+function v5(){return `<h2>🧾 退稅流程</h2><div class="card"><h3>① 店家掃護照</h3>JP refund：需先掃描登錄並選擇退稅方式（機台：Cash Japan）<br>J-Tax refund：不用掃，直接去機場（機台：都可以）</div><div class="card"><h3>② 出境大廳</h3>2 樓出境大廳 G 櫃檯</div><div class="card"><h3>③ 安檢後領退稅金</h3>3 樓安檢後，到 CASH JAPAN 刷護照領日圓</div>`+bk}
+function r(){nav();$('#v').innerHTML=[v0,v1,v2,v3,v4,v5][tab]();fresh=0}
+cd();setInterval(cd,3e4);r();upd();
+</script></body></html>
